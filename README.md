@@ -53,4 +53,18 @@ Clone the repository:
 ```bash
 git clone https://github.com/cesarmonteiro09/marketing-statistical-analysis-numpy.git
 cd marketing-statistical-analysis-numpy
+```
 
+## Visualizations
+
+### Purchase Value Distribution
+
+![Purchase value distribution](images/purchase-distribution.png)
+
+The histogram shows the distribution of purchase values, together with the mean and median.
+
+### Correlation Matrix
+
+![Correlation matrix](images/correlation-matrix.png)
+
+The heatmap summarizes the linear relationships between visits, browsing time, cart items, and purchase value.
